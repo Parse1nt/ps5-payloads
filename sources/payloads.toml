@@ -25,21 +25,21 @@
 #                    even if it appears in an external list.
 
 ["https://github.com/drakmor/nanoDNS"]
-id = "nanoDNS"
+id = "nanodns"
 name = "nanoDNS"
 description = "Playstation 5 DNS proxy server"
 category = "Networking & Servers"
 asset_pattern = '^nanodns\.elf$'
 
 ["https://github.com/Fenix46/kstuff-ng-14.xx/"]
-id = "ElKerninoStuff"
+id = "elkerninostuff"
 name = "ElKerninoStuff"
 description = "PS5 14.xx kstuff-ng"
 category = "System & Jailbreak"
 asset_pattern = '^kstuff\.elf$'
 
 ["https://github.com/Fenix46/ShadowMountPlus-14.23/"] 
-id = "ShadowMountPlus-14.23"
+id = "shadowmountplus-14.23"
 name = "ShadowMountPlus-14.23"
 description = "Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support"
 category = "Utilities & Tools"
