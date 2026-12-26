@@ -53,3 +53,27 @@ description = "Standalone PS5 Performance Overlay"
 category = "Utilities & Tools"
 icon = "https://github.com/X1NONs/PrefBar/blob/main/Docs/logo.png"
 asset_pattern = '(?i)^prefbar.*\.elf$'
+
+["https://github.com/phantomptr/ps5upload"]
+id = "ps5upload"
+name = "ps5upload"
+description = "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser."
+category = "Files & Saves"
+icon = "https://github.com/phantomptr/ps5upload/blob/main/branding/icon.svg"
+asset_pattern = '(?i)^ps5upload-.*\.elf$'
+
+["https://github.com/eymenhuda/elnino-autoloader"]
+id = "elnino-autoloader"
+name = "elnino-autoloader"
+description = "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42"
+category = "Loaders"
+icon = "https://github.com/eymenhuda/elnino-autoloader/blob/main/assets/icon.ico"
+asset_pattern = '^eymenhuda-elninoautoloader\.elf$'
+
+["https://github.com/owendswang/ps5-web-file-manager"]
+id = "ps5-web-file-manager"
+name = "ps5-web-file-manager"
+description = "A file manager for PS5 with a web UI."
+category = "Files & Saves"
+icon = "https://github.com/owendswang/ps5-web-file-manager/blob/main/assets/icon0.png"
+asset_pattern = '(?i)^web-file-mgr-v.*\.elf$'
