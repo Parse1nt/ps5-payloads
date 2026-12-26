@@ -1,79 +1,50 @@
-# Your payloads. This file must be edited manually.
-# payloads.json, payloads_v2.json, icons.json, and the README
-# payload table are generated automatically.
-#
-# To add a payload, simply enter its repository URL
-# between square brackets and quotation marks:
-#
-#   ["https://github.com/author/repo"]
-#
-# Optional fields to specify below the URL:
-#
-#   id               Permanent identifier ([a-z0-9._-]).
-#                    Do not change it once published.
-#   name             Display name.
-#   description      Description (defaults to the repository description).
-#   category         "System & Jailbreak", "Loaders", "Games", "Files & Saves",
-#                    "Networking & Servers", "Monitoring & Debugging"
-#                    or "Utilities & Tools".
-#   icon             Image URL, local path, or "@username"
-#                    (defaults to the author's GitHub avatar).
-#   asset_pattern    Regular expression used to select the .elf file
-#                    when a release contains multiple assets.
-#   track_prerelease true = include pre-release versions as well.
-#   skip             true = exclude the payload from the catalog,
-#                    even if it appears in an external list.
+# Parse1nt PS5 Payloads
 
-["https://github.com/drakmor/nanoDNS"]
-id = "nanodns"
-name = "nanoDNS"
-description = "Playstation 5 DNS proxy server"
-category = "Networking & Servers"
-asset_pattern = '^nanodns\.elf$'
+Personal payload catalog for [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager).
+It is updated automatically every 6 hours with GitHub Actions. No binaries are hosted here: each
+download links to its author's release.
 
-["https://github.com/Fenix46/kstuff-ng-14.xx/"]
-id = "elkerninostuff"
-name = "ElKerninoStuff"
-description = "PS5 14.xx kstuff-ng"
-category = "System & Jailbreak"
-asset_pattern = '^kstuff\.elf$'
+## Add to Payload Manager
 
-["https://github.com/Fenix46/ShadowMountPlus-14.23/"] 
-id = "shadowmountplus-14.23"
-name = "ShadowMountPlus-14.23"
-description = "Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support"
-category = "Utilities & Tools"
-icon = "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/refs/heads/main/smp_icon.png"
-asset_pattern = '^shadowmountplus\.elf$'
+In **Settings → Manage Sources → Add Source**, paste:
 
-["https://github.com/X1NONs/PrefBar"]
-id = "PrefBar"
-name = "PrefBar"
-description = "Standalone PS5 Performance Overlay"
-category = "Utilities & Tools"
-icon = "https://github.com/X1NONs/PrefBar/blob/main/Docs/logo.png"
-asset_pattern = '(?i)^prefbar.*\.elf$'
+```text
+https://parse1nt.github.io/ps5-payloads/payloads_v2.json
+```
 
-["https://github.com/phantomptr/ps5upload"]
-id = "ps5upload"
-name = "ps5upload"
-description = "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser."
-category = "Files & Saves"
-icon = "https://github.com/phantomptr/ps5upload/blob/main/branding/icon.svg"
-asset_pattern = '(?i)^ps5upload-.*\.elf$'
+## Payloads
 
-["https://github.com/eymenhuda/elnino-autoloader"]
-id = "elnino-autoloader"
-name = "elnino-autoloader"
-description = "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42"
-category = "Loaders"
-icon = "https://github.com/eymenhuda/elnino-autoloader/blob/main/assets/icon.ico"
-asset_pattern = '^eymenhuda-elninoautoloader\.elf$'
+<!-- PAYLOADS_START -->
+| Payload | Version | Description | Last updated | Links |
+| --- | --- | --- | --- | --- |
+| **ElKerninoStuff** | `v0.1.5` | PS5 14.xx kstuff-ng | `2026-12-26` | [Repository](https://github.com/Fenix46/kstuff-ng-14.xx/) · [Download](https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.5/kstuff.elf) |
+| **elnino-autoloader** | `elnino-v1.0.6` | Offline ElNino WebKit autoloader installer for PS5 14.00-14.42 | `2026-12-26` | [Repository](https://github.com/eymenhuda/elnino-autoloader) · [Download](https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf) |
+| **PrefBar** | `v0.4.2` | Standalone PS5 Performance Overlay | `2026-12-26` | [Repository](https://github.com/X1NONs/PrefBar) · [Download](https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf) |
+| **ps5upload** | `v14.0.10` | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser. | `2026-12-26` | [Repository](https://github.com/phantomptr/ps5upload) · [Download](https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf) |
+| **ShadowMountPlus-14.23** | `1.7beta11-14.23.2` | Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support | `2026-12-25` | [Repository](https://github.com/Fenix46/ShadowMountPlus-14.23/) · [Download](https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf) |
+| **nanoDNS** | `0.4a` | Playstation 5 DNS proxy server | `2026-12-24` | [Repository](https://github.com/drakmor/nanoDNS) · [Download](https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf) |
+| **ps5-web-file-manager** | `v1.18` | A file manager for PS5 with a web UI. | `2026-12-22` | [Repository](https://github.com/owendswang/ps5-web-file-manager) · [Download](https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf) |
+<!-- PAYLOADS_END -->
 
-["https://github.com/owendswang/ps5-web-file-manager"]
-id = "ps5-web-file-manager"
-name = "ps5-web-file-manager"
-description = "A file manager for PS5 with a web UI."
-category = "Files & Saves"
-icon = "https://github.com/owendswang/ps5-web-file-manager/blob/main/assets/icon0.png"
-asset_pattern = '(?i)^web-file-mgr-v.*\.elf$'
+## Edit the catalog
+
+- **Add, remove, or customize payloads:** [`sources/payloads.toml`](sources/payloads.toml).
+- **Include lists from other repositories:** [`sources/lists.toml`](sources/lists.toml) (none enabled).
+
+When changes are saved to `main`, the catalog is regenerated and published. Do not manually edit
+`payloads.json`, `payloads_v2.json`, `icons.json`, or the table above.
+
+Only `.elf` files are published. If a repository fails, its last known entry is retained
+and a warning is shown in the Actions tab.
+
+To run locally (Python 3.11 or later):
+
+```bash
+pip install pillow && python update_payloads.py
+```
+
+## Credits
+
+Based on [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) by itsPLK, with ideas from
+[ps5-payloads-atlas](https://github.com/lucaszhongsj/ps5-payloads-atlas) by lucaszhongsj.
+Each payload belongs to its respective author.
