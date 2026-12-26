@@ -47,7 +47,7 @@ icon = "https://raw.githubusercontent.com/Fenix46/ShadowMountPlus-14.23/refs/hea
 asset_pattern = '^shadowmountplus\.elf$'
 
 ["https://github.com/X1NONs/PrefBar"]
-id = "PrefBar"
+id = "prefbar"
 name = "PrefBar"
 description = "Standalone PS5 Performance Overlay"
 category = "Utilities & Tools"
