@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b1019">
-  <meta name="description" content="A personal selection of PS5 networking, monitoring, and file-management utilities.">
+  <meta name="description" content="A personal catalog of PS5 payloads.">
   <title>Parse1nt — PS5 Utilities</title>
   <style>
     :root{color-scheme:dark;--bg:#0b1019;--panel:#151e2c;--line:#263346;--text:#eaf1fa;--muted:#a3b2c7;--accent:#8cc9ff}
@@ -44,6 +44,8 @@
     footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
     @media(max-width:720px){.wrap{padding:24px 16px 36px}.grid{grid-template-columns:1fr}.hero{margin:32px 0 24px}.card{padding:18px}}
     @media(max-width:360px){.avatar{width:44px;height:44px}.card-top{gap:9px}.version{font-size:10px}.mast{align-items:flex-start}}
+    .source{margin:0 0 30px;color:var(--muted)}
+    .source code{display:block;margin-top:8px;padding:12px;background:#151e2c;border:1px solid #263346;border-radius:8px;color:#eaf1fa;overflow-wrap:anywhere;word-break:break-word}
   </style>
 </head>
 <body>
@@ -51,81 +53,69 @@
     <header class="mast"><div class="brand"><span class="mark" aria-hidden="true">P</span> Parse1nt</div><span>PS5 Utilities</span></header>
     <section class="hero"><h1>PS5 utilities</h1><p>A personal selection of useful tools. Browse their official repositories and release notes.</p></section>
     <section aria-labelledby="selection-title">
-      <div class="section-heading"><h2 id="selection-title">Utilities</h2><span class="count">4 projects</span></div>
-      <div class="grid"><article class="card">
-  <div class="card-top">
-    <img class="avatar" src="https://avatars.githubusercontent.com/u/1344732?v=4" alt="" width="56" height="56" loading="lazy" decoding="async">
-    <div class="card-heading">
-      <span class="category">Networking</span>
-      <h2>nanoDNS</h2>
-      <span class="author">drakmor</span>
-    </div>
-    <span class="version">0.4a</span>
-  </div>
-  <p class="description">Lightweight local DNS proxy for PS5.</p>
-  <div class="card-bottom"><span class="date">Released 2026-12-24</span>
-    <nav aria-label="nanoDNS links">
-      <a href="https://github.com/drakmor/nanoDNS" rel="noopener noreferrer">Repository</a>
-      <a class="release" href="https://github.com/drakmor/nanoDNS/releases/tag/0.4a" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span></a>
-    </nav>
-  </div>
-</article>
-<article class="card">
-  <div class="card-top">
-    <img class="avatar" src="https://avatars.githubusercontent.com/u/155997454?v=4" alt="" width="56" height="56" loading="lazy" decoding="async">
-    <div class="card-heading">
-      <span class="category">Monitoring</span>
-      <h2>PrefBar</h2>
-      <span class="author">X1NONs</span>
-    </div>
-    <span class="version">v0.4.2</span>
-  </div>
-  <p class="description">In-game overlay for performance and system telemetry.</p>
-  <div class="card-bottom"><span class="date">Released 2026-12-26</span>
-    <nav aria-label="PrefBar links">
-      <a href="https://github.com/X1NONs/PrefBar" rel="noopener noreferrer">Repository</a>
-      <a class="release" href="https://github.com/X1NONs/PrefBar/releases/tag/v0.4.2" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span></a>
-    </nav>
-  </div>
-</article>
-<article class="card">
-  <div class="card-top">
-    <img class="avatar" src="https://avatars.githubusercontent.com/u/254021847?v=4" alt="" width="56" height="56" loading="lazy" decoding="async">
-    <div class="card-heading">
-      <span class="category">File transfer</span>
-      <h2>ps5upload</h2>
-      <span class="author">phantomptr</span>
-    </div>
-    <span class="version">v14.0.10</span>
-  </div>
-  <p class="description">Fast file transfers between your computer and PS5.</p>
-  <div class="card-bottom"><span class="date">Released 2026-12-26</span>
-    <nav aria-label="ps5upload links">
-      <a href="https://github.com/phantomptr/ps5upload" rel="noopener noreferrer">Repository</a>
-      <a class="release" href="https://github.com/phantomptr/ps5upload/releases/tag/v14.0.10" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span></a>
-    </nav>
-  </div>
-</article>
-<article class="card">
-  <div class="card-top">
-    <img class="avatar" src="https://avatars.githubusercontent.com/u/9076865?v=4" alt="" width="56" height="56" loading="lazy" decoding="async">
-    <div class="card-heading">
-      <span class="category">File management</span>
-      <h2>PS5 Web File Manager</h2>
-      <span class="author">owendswang</span>
-    </div>
-    <span class="version">v1.18</span>
-  </div>
-  <p class="description">Manage files through a browser-based interface.</p>
-  <div class="card-bottom"><span class="date">Released 2026-12-22</span>
-    <nav aria-label="PS5 Web File Manager links">
-      <a href="https://github.com/owendswang/ps5-web-file-manager" rel="noopener noreferrer">Repository</a>
-      <a class="release" href="https://github.com/owendswang/ps5-web-file-manager/releases/tag/v1.18" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span></a>
-    </nav>
-  </div>
-</article></div>
+      <p class="source">In Payload Manager, go to <strong>Settings → Manage Sources → Add Source</strong> and paste:<code id="source-url"></code></p>
+      <div class="section-heading"><h2 id="selection-title">Payloads</h2><span class="count" id="count">Loading…</span></div>
+      <div class="grid" id="grid"></div>
+      <noscript>JavaScript is required. See <a href="payloads_v2.json">payloads_v2.json</a>.</noscript>
     </section>
-    <footer>Release information checked on December 26, 2026. Verify compatibility before updating.</footer>
+    <footer>Generated from the catalog. Verify compatibility before updating.</footer>
   </main>
+<script>
+(function () {
+  function get(url, done, fail) {
+    var x = new XMLHttpRequest();
+    x.open('GET', url + '?t=' + Date.now());
+    x.onload = function () {
+      var data;
+      try { data = JSON.parse(x.responseText); } catch (e) { return fail(); }
+      done(data);
+    };
+    x.onerror = fail;
+    x.send();
+  }
+  function add(parent, tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    parent.appendChild(e);
+    return e;
+  }
+  function link(parent, text, href, cls) {
+    var a = add(parent, 'a', cls, text);
+    if (/^https:\/\//.test(href)) a.href = href;
+    a.rel = 'noopener noreferrer';
+  }
+  function render(list, icons) {
+    var grid = document.getElementById('grid');
+    list.forEach(function (p) {
+      var card = add(grid, 'article', 'card');
+      var top = add(card, 'div', 'card-top');
+      if (icons[p.icon_key]) {
+        var img = add(top, 'img', 'avatar');
+        img.alt = '';
+        img.src = icons[p.icon_key];
+      }
+      var head = add(top, 'div', 'card-heading');
+      add(head, 'span', 'category', p.category);
+      add(head, 'h2', '', p.name);
+      add(head, 'span', 'author', p.author);
+      add(top, 'span', 'version', p.version);
+      add(card, 'p', 'description', p.description);
+      var bottom = add(card, 'div', 'card-bottom');
+      add(bottom, 'span', 'date', 'Released ' + p.last_update);
+      var nav = add(bottom, 'nav');
+      link(nav, 'Repository', p.source);
+      link(nav, 'Download', p.url, 'release');
+    });
+    document.getElementById('count').textContent = list.length + ' projects';
+  }
+  function fail() { document.getElementById('count').textContent = 'Could not load the catalog'; }
+  document.getElementById('source-url').textContent = new URL('payloads_v2.json', location.href).href;
+  get('payloads_v2.json', function (catalog) {
+    get('icons.json', function (i) { render(catalog.payloads, i.icons || {}); },
+        function () { render(catalog.payloads, {}); });
+  }, fail);
+})();
+</script>
 </body>
 </html>

@@ -2,7 +2,6 @@
 link straight to its .elf. No binaries are hosted; each one is only downloaded
 to compute its checksum."""
 import hashlib
-import html
 import json
 import os
 import re
@@ -313,71 +312,11 @@ def update_readme(payloads):
     README.write_text(head + start + '\n' + '\n'.join(rows) + '\n' + end + tail, encoding='utf-8')
 
 
-# Colors come first as plain values: old PS5 WebKit ignores color-scheme.
-PAGE = '''<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
-<title>{title}</title>
-<style>
-:root {{ color-scheme: dark light; }}
-body {{ margin: 0 auto; max-width: 860px; padding: 24px 16px; background: #10131a; color: #e8ebf2; font: 16px/1.5 system-ui, -apple-system, sans-serif; }}
-a {{ color: #8ab4ff; }}
-code {{ display: block; padding: 12px; border-radius: 8px; background: #1b202b; overflow-wrap: anywhere; word-break: break-word; }}
-ul {{ list-style: none; margin: 0; padding: 0; }}
-li {{ display: flex; margin: 16px 0; padding: 16px; border-radius: 12px; background: #1b202b; }}
-img {{ flex: none; width: 64px; height: 64px; margin-right: 16px; border-radius: 12px; }}
-h2 {{ margin-top: 32px; }}
-h3, p {{ margin: 0 0 6px; overflow-wrap: anywhere; }}
-.meta {{ color: #a9b1c2; font-size: 14px; }}
-.links a {{ display: inline-block; margin-right: 16px; padding: 4px 0; }}
-@media (prefers-color-scheme: light) {{
-  body {{ background: #f5f6fa; color: #1a1d24; }}
-  code, li {{ background: #fff; }}
-  a {{ color: #1a56c4; }}
-  .meta {{ color: #596073; }}
-}}
-</style>
-</head>
-<body>
-<h1>{title}</h1>
-<p>In Payload Manager, go to <strong>Settings → Manage Sources → Add Source</strong> and paste this address:</p>
-<code>{url}</code>
-<h2>Payloads ({count})</h2>
-<ul>
-{items}
-</ul>
-</body>
-</html>
-'''
-
-
-def catalog_url():
-    owner, _, repo = os.environ.get('GITHUB_REPOSITORY', 'ImPixeluwu/ps5-payloads').partition('/')
-    return f'https://{owner.lower()}.github.io/{repo}/{CATALOG_V2}'
-
-
 def build_site(payloads):
-    icons = json.loads(ICONS.read_text(encoding='utf-8'))['icons'] if ICONS.exists() else {}
-    items = []
-    for p in payloads:
-        e = {k: html.escape(str(v), quote=True) for k, v in p.items()}
-        icon = icons.get(p.get('icon_key'))
-        image = f'<img src="{html.escape(icon, quote=True)}" alt="">' if icon else ''
-        items.append(
-            f'<li>{image}<div><h3>{e["name"]}</h3><p>{e["description"]}</p>'
-            f'<p class="meta">{e["version"]} · {e["last_update"]} · {e["category"]} · {e["author"]}</p>'
-            f'<p class="links"><a href="{e["url"]}">Download</a><a href="{e["source"]}">Repository</a></p>'
-            '</div></li>')
     shutil.rmtree(SITE, ignore_errors=True)
     SITE.mkdir()
-    (SITE / 'index.html').write_text(PAGE.format(
-        title=html.escape(CATALOG_NAME), url=html.escape(catalog_url()),
-        count=len(payloads), items='\n'.join(items)), encoding='utf-8')
-    for path in (CATALOG, CATALOG_V2, ICONS):
-        shutil.copyfile(path, SITE / path)
+    for path in (Path(__file__).with_name('index.html'), CATALOG, CATALOG_V2, ICONS):
+        shutil.copyfile(path, SITE / path.name)
 
 
 if __name__ == '__main__':
