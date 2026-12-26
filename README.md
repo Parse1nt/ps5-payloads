@@ -17,9 +17,13 @@ https://parse1nt.github.io/ps5-payloads/payloads_v2.json
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last updated | Links |
 | --- | --- | --- | --- | --- |
-| **Leonida Enhanced Edition** | `v3.0.1` | For GTA VI 01.003.001 and 01.002.001. Load it before you start the game. | `2026-12-26` | [Repository](https://github.com/lowbit/leonida-enhanced-edition) · [Download](https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.0.1/leonida-ee.elf) |
-| **ps5-discord-ng** | `1.0.7` | Discord Game Base voice chat without PSN, voice overlay and Go Live streaming (FW 11.00-13.60) | `2026-12-25` | [Repository](https://github.com/geodox/ps5-discord-ng) · [Download](https://github.com/geodox/ps5-discord-ng/releases/download/1.0.7/ps5-discord-ng.elf) |
-| **VI-Patch** | `v1.9.5` | Patches for Grand Theft Auto VI. Load it before you start the game. | `2026-12-06` | [Repository](https://github.com/ZiZc3/VI-Patch) · [Download](https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf) |
+| **ElKerninoStuff** | `v0.1.5` | PS5 14.xx kstuff-ng | `2026-12-26` | [Repository](https://github.com/Fenix46/kstuff-ng-14.xx/) · [Download](https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.5/kstuff.elf) |
+| **elnino-autoloader** | `elnino-v1.0.6` | Offline ElNino WebKit autoloader installer for PS5 14.00-14.42 | `2026-12-26` | [Repository](https://github.com/eymenhuda/elnino-autoloader) · [Download](https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf) |
+| **PrefBar** | `v0.4.2` | Standalone PS5 Performance Overlay | `2026-12-26` | [Repository](https://github.com/X1NONs/PrefBar) · [Download](https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf) |
+| **ps5upload** | `v14.0.10` | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser. | `2026-12-26` | [Repository](https://github.com/phantomptr/ps5upload) · [Download](https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf) |
+| **ShadowMountPlus-14.23** | `1.7beta11-14.23.2` | Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support | `2026-12-25` | [Repository](https://github.com/Fenix46/ShadowMountPlus-14.23/) · [Download](https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf) |
+| **nanoDNS** | `0.4a` | Playstation 5 DNS proxy server | `2026-12-24` | [Repository](https://github.com/drakmor/nanoDNS) · [Download](https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf) |
+| **ps5-web-file-manager** | `v1.18` | A file manager for PS5 with a web UI. | `2026-12-22` | [Repository](https://github.com/owendswang/ps5-web-file-manager) · [Download](https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf) |
 <!-- PAYLOADS_END -->
 
 ## Edit the catalog
