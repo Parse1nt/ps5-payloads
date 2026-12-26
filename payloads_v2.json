@@ -14,7 +14,7 @@
       "version": "v0.1.5",
       "category": "System & Jailbreak",
       "checksum": "0c6c39e512a52aba6f5075dbb699a60aa76f9848e13e4f323e7f4115c577a7c2",
-      "icon_key": "c24f403fec3e5fd32290610d57163aced5d5b3a73194a3d5896c44497429f317"
+      "icon_key": "fa6b5f05159c6bcc2f6f09655d5871a77758c03d9d42dc29b8f5580e5fd7632a"
     },
     {
       "id": "elnino-autoloader",
@@ -28,7 +28,7 @@
       "version": "elnino-v1.0.6",
       "category": "Loaders",
       "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7",
-      "icon_key": "abd7ea765d33efbabde11c1bd200f21b1f0b654ab7422dbd588a83c00c83856d"
+      "icon_key": "b1fe96ffcddc0ddafbc59dbd59b8a570e820b4a138f3e44159af50d409024e55"
     },
     {
       "id": "prefbar",
@@ -41,7 +41,8 @@
       "last_update": "2026-12-26",
       "version": "v0.4.2",
       "category": "Utilities & Tools",
-      "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53"
+      "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
+      "icon_key": "d391394109ad1e3b998db962db01726fff465e9474fd4aa713d659a1ff0d47c6"
     },
     {
       "id": "ps5upload",
@@ -69,7 +70,7 @@
       "version": "1.7beta11-14.23.2",
       "category": "Utilities & Tools",
       "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
-      "icon_key": "5875825019cd6c32a1ec7cf83376d2a70570aa7016dda4d709a205d0209ed75b"
+      "icon_key": "75f8e36b463973bb45ac98a754cc981ccbf0df64133805592c67299ed7d8c6f7"
     },
     {
       "id": "nanodns",
@@ -83,7 +84,7 @@
       "version": "0.4a",
       "category": "Networking & Servers",
       "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
-      "icon_key": "13afef33e0e36e74eef2b0b1a817150159898076e1366c7f5d319ab4d2dd2ead"
+      "icon_key": "85b0496a8356525b94ad61b963d73148ca3bd1ea6194f4b79b1786243239e013"
     },
     {
       "id": "ps5-web-file-manager",
@@ -97,7 +98,7 @@
       "version": "v1.18",
       "category": "Files & Saves",
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-      "icon_key": "46e33ca099f395a8581b00a6585703bc6ca8d6c01829d949c21b93f37cb39f13"
+      "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     }
   ]
 }
