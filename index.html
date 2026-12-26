@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1019">
+  <title>Parse1nt — PS5 Utilities</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1019;--panel:#151e2c;--line:#263346;--text:#eaf1fa;--muted:#a3b2c7;--accent:#8cc9ff}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 70% 0%,#15243b 0%,transparent 45%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+    .wrap{max-width:1080px;padding:44px 28px 48px;margin:0 auto}
+    .mast{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:24px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--text);font-weight:750;letter-spacing:.04em}
+    .mark{display:grid;place-items:center;background:linear-gradient(145deg,#398bde,#234779);border:1px solid #6fa7dd;border-radius:10px;width:32px;height:32px;color:#fff;font-size:19px;font-weight:800;box-shadow:0 6px 24px #25599b33}
+    .hero{margin:40px 0 30px}
+    h1{font-size:clamp(34px,6vw,54px);line-height:1.04;letter-spacing:-.055em;margin:0 0 12px;font-weight:760}
+    .hero p{margin:0;color:var(--muted);max-width:640px}
+    .section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+    .section-heading h2{margin:0;font-size:19px;letter-spacing:-.02em}
+    .count{color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .card{min-width:0;background:linear-gradient(150deg,#1a2535,#131c29);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;transition:border-color .15s,background .15s}
+    .card:hover{border-color:#3e5573}
+    .card-top{display:flex;gap:12px;align-items:flex-start}
+    .avatar{width:56px;height:56px;object-fit:cover;background:#243348;border:1px solid #34455d;border-radius:13px;flex-shrink:0}
+    .card-heading{min-width:0;flex:1}
+    .category{display:block;color:var(--accent);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;line-height:1.3}
+    .card h2{font-size:19px;line-height:1.3;letter-spacing:-.025em;margin:4px 0 0;overflow-wrap:anywhere}
+    .author{font-size:12px;color:var(--muted);display:block;margin-top:3px}
+    .version{font-size:11px;white-space:nowrap;line-height:1.3;background:#21334b;border:1px solid #344a66;border-radius:7px;padding:6px 8px;color:#b9daff;font-variant-numeric:tabular-nums}
+    .description{color:#c3cfde;margin:18px 0 22px;flex:1;font-size:14px;min-height:42px}
+    .card-bottom{border-top:1px solid #304055;padding-top:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+    .date{font-size:12px;color:var(--muted)}
+    nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;font-weight:600}
+    nav a{color:#b4d8ff}
+    nav a:hover{text-decoration:underline}
+    nav .release{display:inline-flex;gap:5px;align-items:center;background:#284767;border:1px solid #42698f;padding:6px 10px;border-radius:8px;color:#e3f2ff}
+    nav .release:hover{background:#355d85;text-decoration:none}
+    footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+    @media(max-width:720px){.wrap{padding:24px 16px 36px}.grid{grid-template-columns:1fr}.hero{margin:32px 0 24px}.card{padding:18px}}
+    @media(max-width:360px){.avatar{width:44px;height:44px}.card-top{gap:9px}.version{font-size:10px}.mast{align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="mast"><div class="brand"><span class="mark" aria-hidden="true">P</span> Parse1nt</div><span>PS5 Utilities</span></header>
+    <section class="hero"><h1>PS5 utilities</h1><p>A personal selection of useful tools. Browse their official repositories and release notes.</p></section>
+    <section aria-labelledby="selection-title">
+      <div class="section-heading"><h2 id="selection-title">Utilities</h2><span class="count">4 projects</span></div>
+      <div class="grid"><article class="card">
+  <div class="card-top">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/1344732?v=4" alt="" width="56" height="56" loading="lazy" decoding="async">
+    <div class="card-heading">
+      <span class="category">Networking</span>
+      <h2>nanoDNS</h2>
+      <span class="author">drakmor</span>
+    </div>
+    <span class="version">0.4a</span>
+  </div>
+  <p class="description">Lightweight local DNS proxy for PS5.</p>
+  <div class="card-bottom"><span class="date">Released 2026-12-24</span>
+    <nav aria-label="nanoDNS links">
+      <a href="https://github.com/drakmor/nanoDNS" rel="noopener noreferrer">Repository</a>
+      <a class="release" href="https://github.com/drakmor/nanoDNS/releases/tag/0.4a" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</article>
+<article class="card">
+  <div class="card-top">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/155997454?v=4" alt="" width="56" height="56" loading="lazy" decoding="async">
+    <div class="card-heading">
+      <span class="category">Monitoring</span>
+      <h2>PrefBar</h2>
+      <span class="author">X1NONs</span>
+    </div>
+    <span class="version">v0.4.2</span>
+  </div>
+  <p class="description">In-game overlay for performance and system telemetry.</p>
+  <div class="card-bottom"><span class="date">Released 2026-12-26</span>
+    <nav aria-label="PrefBar links">
+      <a href="https://github.com/X1NONs/PrefBar" rel="noopener noreferrer">Repository</a>
+      <a class="release" href="https://github.com/X1NONs/PrefBar/releases/tag/v0.4.2" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</article>
+<article class="card">
+  <div class="card-top">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/254021847?v=4" alt="" width="56" height="56" loading="lazy" decoding="async">
+    <div class="card-heading">
+      <span class="category">File transfer</span>
+      <h2>ps5upload</h2>
+      <span class="author">phantomptr</span>
+    </div>
+    <span class="version">v14.0.10</span>
+  </div>
+  <p class="description">Fast file transfers between your computer and PS5.</p>
+  <div class="card-bottom"><span class="date">Released 2026-12-26</span>
+    <nav aria-label="ps5upload links">
+      <a href="https://github.com/phantomptr/ps5upload" rel="noopener noreferrer">Repository</a>
+      <a class="release" href="https://github.com/phantomptr/ps5upload/releases/tag/v14.0.10" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</article>
+<article class="card">
+  <div class="card-top">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/9076865?v=4" alt="" width="56" height="56" loading="lazy" decoding="async">
+    <div class="card-heading">
+      <span class="category">File management</span>
+      <h2>PS5 Web File Manager</h2>
+      <span class="author">owendswang</span>
+    </div>
+    <span class="version">v1.18</span>
+  </div>
+  <p class="description">Manage files through a browser-based interface.</p>
+  <div class="card-bottom"><span class="date">Released 2026-12-22</span>
+    <nav aria-label="PS5 Web File Manager links">
+      <a href="https://github.com/owendswang/ps5-web-file-manager" rel="noopener noreferrer">Repository</a>
+      <a class="release" href="https://github.com/owendswang/ps5-web-file-manager/releases/tag/v1.18" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</article></div>
+    </section>
+    <footer>Release information checked on December 26, 2026. Verify compatibility before updating.</footer>
+  </main>
+</body>
+</html>
