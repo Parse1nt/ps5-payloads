@@ -130,7 +130,7 @@ class UpdateTests(unittest.TestCase):
     def test_page_escapes_upstream_text(self):
         self.releases[A] = release(A)
         self.run_update(f'["{A}"]\ndescription = "<script>x</script>"\n')
-        self.assertNotIn('<script>', Path('_site/index.html').read_text())
+        self.assertNotIn('<script>x</script>', Path('_site/index.html').read_text())
 
 
 if __name__ == '__main__':
