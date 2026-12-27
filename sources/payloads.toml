@@ -84,3 +84,9 @@ id = "kstuff-ng"
 name = "kstuff-ng"
 description = "kstuff-ng"
 category = "Utilities & Tools"
+
+["https://github.com/KacperFR/Kacpers-ViceTuner"]
+id = "kacpers-vicetuner"
+name = "Kacpers-ViceTuner"
+description = "Kacpers ViceTuner - PS5 14.23 (ElNino) port of ViceTuner with Adaptive FG Output FPS Cap"
+category = "Utilities & Tools"
