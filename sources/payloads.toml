@@ -77,3 +77,10 @@ description = "A file manager for PS5 with a web UI."
 category = "Files & Saves"
 icon = "https://github.com/owendswang/ps5-web-file-manager/blob/main/assets/icon0.png"
 asset_pattern = '(?i)^web-file-mgr-v.*\.elf$'
+
+["https://github.com/EchoStretch/kstuff-ng"]
+asset_pattern = "^kstuff\\-[0-9.]+xx\\.elf$"
+id = "kstuff-ng"
+name = "kstuff-ng"
+description = "kstuff-ng"
+category = "Utilities & Tools"
