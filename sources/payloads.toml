@@ -90,3 +90,10 @@ id = "kacpers-vicetuner"
 name = "Kacpers-ViceTuner"
 description = "Kacpers ViceTuner - PS5 14.23 (ElNino) port of ViceTuner with Adaptive FG Output FPS Cap"
 category = "Utilities & Tools"
+
+["https://github.com/Swordpdf/ps5-fgng"]
+asset_pattern = "^ps[0-9.]+\\-fg\\-ng\\-[0-9.]+\\.elf$"
+id = "ps5-fgng"
+name = "ps5-fgng"
+description = "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone."
+category = "Utilities & Tools"
