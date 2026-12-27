@@ -17,32 +17,32 @@
       "icon_key": "c24f403fec3e5fd32290610d57163aced5d5b3a73194a3d5896c44497429f317"
     },
     {
+      "id": "elnino-autoloader",
+      "name": "elnino-autoloader",
+      "filename": "elnino-autoloader_elnino-v1.0.7.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "source": "https://github.com/eymenhuda/elnino-autoloader",
+      "author": "eymenhuda",
+      "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
+      "last_update": "2026-12-27",
+      "version": "elnino-v1.0.7",
+      "category": "Loaders",
+      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
+      "icon_key": "abd7ea765d33efbabde11c1bd200f21b1f0b654ab7422dbd588a83c00c83856d"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v14.0.11.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
+      "filename": "ps5upload_v14.0.12.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-27",
-      "version": "v14.0.11",
+      "version": "v14.0.12",
       "category": "Files & Saves",
-      "checksum": "f063c1cc27828f96709243bce369d3c1544353b52f1ad978627dd5fe48f42faa",
+      "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b",
       "icon_key": "d19e006766be4def85053945dda09a7429ffdb6910179a87b4fa7560a2412bd5"
-    },
-    {
-      "id": "elnino-autoloader",
-      "name": "elnino-autoloader",
-      "filename": "elnino-autoloader_elnino-v1.0.6.elf",
-      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf",
-      "source": "https://github.com/eymenhuda/elnino-autoloader",
-      "author": "eymenhuda",
-      "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
-      "last_update": "2026-12-26",
-      "version": "elnino-v1.0.6",
-      "category": "Loaders",
-      "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7",
-      "icon_key": "abd7ea765d33efbabde11c1bd200f21b1f0b654ab7422dbd588a83c00c83856d"
     },
     {
       "id": "kacpers-vicetuner",
@@ -127,6 +127,20 @@
       "category": "Files & Saves",
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "icon_key": "46e33ca099f395a8581b00a6585703bc6ca8d6c01829d949c21b93f37cb39f13"
+    },
+    {
+      "id": "ps5-fgng",
+      "name": "ps5-fgng",
+      "filename": "ps5-fgng_v1.0.0.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng",
+      "author": "Swordpdf",
+      "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
+      "last_update": "2026-12-19",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
+      "icon_key": "e4f6d1d88e181125f908130979fec972473ee322ccff7040ab7d97b5f60acfdd"
     }
   ]
 }
