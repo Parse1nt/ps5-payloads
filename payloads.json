@@ -26,6 +26,19 @@
     "icon_key": "abd7ea765d33efbabde11c1bd200f21b1f0b654ab7422dbd588a83c00c83856d"
   },
   {
+    "name": "Kacpers-ViceTuner",
+    "filename": "kacpers-vicetuner_v2.7.3.elf",
+    "url": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/download/v2.7.3/KacpersViceTuner_v2.7.3.elf",
+    "source": "https://github.com/KacperFR/Kacpers-ViceTuner",
+    "author": "KacperFR",
+    "description": "Kacpers ViceTuner - PS5 14.23 (ElNino) port of ViceTuner with Adaptive FG Output FPS Cap",
+    "last_update": "2026-12-26",
+    "version": "v2.7.3",
+    "category": "Utilities & Tools",
+    "checksum": "6fff74ad2c785ade6363fc763ee62dcb9522c440fa120a42017edd87dd486e38",
+    "icon_key": "aaf6343908518657e5839db9050500a716f6a7fe12a472b746b94dfdd496e29c"
+  },
+  {
     "name": "kstuff-ng",
     "filename": "kstuff-ng_v1.06.elf",
     "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
