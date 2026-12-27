@@ -1,0 +1,62 @@
+name: Add payload
+
+on:
+  workflow_dispatch: # Only people with write access can run this
+    inputs:
+      url:
+        description: 'Repository URL'
+        required: true
+      category:
+        description: 'Category'
+        type: choice
+        options:
+          - 'Utilities & Tools'
+          - 'System & Jailbreak'
+          - 'Loaders'
+          - 'Games'
+          - 'Files & Saves'
+          - 'Networking & Servers'
+          - 'Monitoring & Debugging'
+      name:
+        description: 'Name (optional)'
+      asset:
+        description: '.elf file name, if the release has several (optional)'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: add-payload
+
+jobs:
+  add:
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Add payload
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PAYLOAD_URL: ${{ inputs.url }}
+          PAYLOAD_NAME: ${{ inputs.name }}
+          PAYLOAD_CATEGORY: ${{ inputs.category }}
+          PAYLOAD_ASSET: ${{ inputs.asset }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python add_payload.py "$PAYLOAD_URL"
+
+      # A push made by a workflow does not start other workflows by itself.
+      - name: Update the catalog
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run update.yml --ref main
