@@ -26,6 +26,19 @@
     "icon_key": "abd7ea765d33efbabde11c1bd200f21b1f0b654ab7422dbd588a83c00c83856d"
   },
   {
+    "name": "kstuff-ng",
+    "filename": "kstuff-ng_v1.06.elf",
+    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng",
+    "author": "EchoStretch",
+    "description": "kstuff-ng",
+    "last_update": "2026-12-26",
+    "version": "v1.06",
+    "category": "Utilities & Tools",
+    "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
+    "icon_key": "49cd69ed47b304e678b1d86fea32a13c895885c29d985e2cde3ea9effb4715d2"
+  },
+  {
     "name": "PrefBar",
     "filename": "prefbar_v0.4.2.elf",
     "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
