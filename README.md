@@ -17,8 +17,8 @@ https://parse1nt.github.io/ps5-payloads/payloads_v2.json
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last updated | Links |
 | --- | --- | --- | --- | --- |
+| **ElKerninoStuff** | `v0.1.7` | PS5 14.xx kstuff-ng | `2026-12-28` | [Repository](https://github.com/Fenix46/kstuff-ng-14.xx/) · [Download](https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf) |
 | **ps5upload** | `v14.0.14` | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser. | `2026-12-28` | [Repository](https://github.com/phantomptr/ps5upload) · [Download](https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf) |
-| **ElKerninoStuff** | `v0.1.6` | PS5 14.xx kstuff-ng | `2026-12-27` | [Repository](https://github.com/Fenix46/kstuff-ng-14.xx/) · [Download](https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.6/kstuff.elf) |
 | **elnino-autoloader** | `elnino-v1.0.7` | Offline ElNino WebKit autoloader installer for PS5 14.00-14.42 | `2026-12-27` | [Repository](https://github.com/eymenhuda/elnino-autoloader) · [Download](https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf) |
 | **Kacpers-ViceTuner** | `v2.7.3` | Kacpers ViceTuner - PS5 14.23 (ElNino) port of ViceTuner with Adaptive FG Output FPS Cap | `2026-12-26` | [Repository](https://github.com/KacperFR/Kacpers-ViceTuner) · [Download](https://github.com/KacperFR/Kacpers-ViceTuner/releases/download/v2.7.3/KacpersViceTuner_v2.7.3.elf) |
 | **kstuff-ng** | `v1.06` | kstuff-ng | `2026-12-26` | [Repository](https://github.com/EchoStretch/kstuff-ng) · [Download](https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf) |

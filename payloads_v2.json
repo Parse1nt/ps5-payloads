@@ -3,6 +3,20 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "elkerninostuff",
+      "name": "ElKerninoStuff",
+      "filename": "elkerninostuff_v0.1.7.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/",
+      "author": "Fenix46",
+      "description": "PS5 14.xx kstuff-ng",
+      "last_update": "2026-12-28",
+      "version": "v0.1.7",
+      "category": "System & Jailbreak",
+      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da",
+      "icon_key": "c24f403fec3e5fd32290610d57163aced5d5b3a73194a3d5896c44497429f317"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v14.0.14.elf",
@@ -15,20 +29,6 @@
       "category": "Files & Saves",
       "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
       "icon_key": "d19e006766be4def85053945dda09a7429ffdb6910179a87b4fa7560a2412bd5"
-    },
-    {
-      "id": "elkerninostuff",
-      "name": "ElKerninoStuff",
-      "filename": "elkerninostuff_v0.1.6.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.6/kstuff.elf",
-      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/",
-      "author": "Fenix46",
-      "description": "PS5 14.xx kstuff-ng",
-      "last_update": "2026-12-27",
-      "version": "v0.1.6",
-      "category": "System & Jailbreak",
-      "checksum": "d9fed3a5a854c1b8a4dc24e5ad69e7fe4b33e60bda374d710b49d60f53dc74b9",
-      "icon_key": "c24f403fec3e5fd32290610d57163aced5d5b3a73194a3d5896c44497429f317"
     },
     {
       "id": "elnino-autoloader",
