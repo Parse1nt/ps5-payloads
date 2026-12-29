@@ -3,6 +3,20 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload_v14.0.15.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+      "source": "https://github.com/phantomptr/ps5upload",
+      "author": "phantomptr",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-29",
+      "version": "v14.0.15",
+      "category": "Files & Saves",
+      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
+      "icon_key": "d19e006766be4def85053945dda09a7429ffdb6910179a87b4fa7560a2412bd5"
+    },
+    {
       "id": "elkerninostuff",
       "name": "ElKerninoStuff",
       "filename": "elkerninostuff_v0.1.7.elf",
@@ -15,20 +29,6 @@
       "category": "System & Jailbreak",
       "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da",
       "icon_key": "c24f403fec3e5fd32290610d57163aced5d5b3a73194a3d5896c44497429f317"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload_v14.0.14.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
-      "source": "https://github.com/phantomptr/ps5upload",
-      "author": "phantomptr",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-28",
-      "version": "v14.0.14",
-      "category": "Files & Saves",
-      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
-      "icon_key": "d19e006766be4def85053945dda09a7429ffdb6910179a87b4fa7560a2412bd5"
     },
     {
       "id": "elnino-autoloader",
