@@ -1,29 +1,42 @@
 [
   {
+    "name": "ElKerninoStuff",
+    "filename": "elkerninostuff_v0.1.9.elf",
+    "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+    "source": "https://github.com/Fenix46/kstuff-ng-14.xx/",
+    "author": "Fenix46",
+    "description": "PS5 14.xx kstuff-ng",
+    "last_update": "2026-12-30",
+    "version": "v0.1.9",
+    "category": "System & Jailbreak",
+    "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b",
+    "icon_key": "c24f403fec3e5fd32290610d57163aced5d5b3a73194a3d5896c44497429f317"
+  },
+  {
+    "name": "ps5-web-file-manager",
+    "filename": "ps5-web-file-manager_v1.19.elf",
+    "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
+    "source": "https://github.com/owendswang/ps5-web-file-manager",
+    "author": "owendswang",
+    "description": "A file manager for PS5 with a web UI.",
+    "last_update": "2026-12-30",
+    "version": "v1.19",
+    "category": "Files & Saves",
+    "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
+    "icon_key": "46e33ca099f395a8581b00a6585703bc6ca8d6c01829d949c21b93f37cb39f13"
+  },
+  {
     "name": "ps5upload",
-    "filename": "ps5upload_v14.0.18.elf",
-    "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf",
+    "filename": "ps5upload_v14.0.20.elf",
+    "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
     "source": "https://github.com/phantomptr/ps5upload",
     "author": "phantomptr",
     "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
     "last_update": "2026-12-30",
-    "version": "v14.0.18",
+    "version": "v14.0.20",
     "category": "Files & Saves",
-    "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
+    "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
     "icon_key": "d19e006766be4def85053945dda09a7429ffdb6910179a87b4fa7560a2412bd5"
-  },
-  {
-    "name": "ElKerninoStuff",
-    "filename": "elkerninostuff_v0.1.8.elf",
-    "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
-    "source": "https://github.com/Fenix46/kstuff-ng-14.xx/",
-    "author": "Fenix46",
-    "description": "PS5 14.xx kstuff-ng",
-    "last_update": "2026-12-29",
-    "version": "v0.1.8",
-    "category": "System & Jailbreak",
-    "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
-    "icon_key": "c24f403fec3e5fd32290610d57163aced5d5b3a73194a3d5896c44497429f317"
   },
   {
     "name": "elnino-autoloader",
@@ -102,19 +115,6 @@
     "category": "Networking & Servers",
     "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
     "icon_key": "13afef33e0e36e74eef2b0b1a817150159898076e1366c7f5d319ab4d2dd2ead"
-  },
-  {
-    "name": "ps5-web-file-manager",
-    "filename": "ps5-web-file-manager_v1.18.elf",
-    "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
-    "source": "https://github.com/owendswang/ps5-web-file-manager",
-    "author": "owendswang",
-    "description": "A file manager for PS5 with a web UI.",
-    "last_update": "2026-12-22",
-    "version": "v1.18",
-    "category": "Files & Saves",
-    "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-    "icon_key": "46e33ca099f395a8581b00a6585703bc6ca8d6c01829d949c21b93f37cb39f13"
   },
   {
     "name": "ps5-fgng",
