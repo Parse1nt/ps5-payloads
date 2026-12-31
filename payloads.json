@@ -1,5 +1,18 @@
 [
   {
+    "name": "elnino-autoloader",
+    "filename": "elnino-autoloader_elnino-v1.0.8.elf",
+    "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf",
+    "source": "https://github.com/eymenhuda/elnino-autoloader",
+    "author": "eymenhuda",
+    "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
+    "last_update": "2026-12-31",
+    "version": "elnino-v1.0.8",
+    "category": "Loaders",
+    "checksum": "040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157",
+    "icon_key": "abd7ea765d33efbabde11c1bd200f21b1f0b654ab7422dbd588a83c00c83856d"
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v14.0.21.elf",
     "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
@@ -37,19 +50,6 @@
     "category": "Files & Saves",
     "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
     "icon_key": "46e33ca099f395a8581b00a6585703bc6ca8d6c01829d949c21b93f37cb39f13"
-  },
-  {
-    "name": "elnino-autoloader",
-    "filename": "elnino-autoloader_elnino-v1.0.7.elf",
-    "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
-    "source": "https://github.com/eymenhuda/elnino-autoloader",
-    "author": "eymenhuda",
-    "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
-    "last_update": "2026-12-27",
-    "version": "elnino-v1.0.7",
-    "category": "Loaders",
-    "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
-    "icon_key": "abd7ea765d33efbabde11c1bd200f21b1f0b654ab7422dbd588a83c00c83856d"
   },
   {
     "name": "Kacpers-ViceTuner",
