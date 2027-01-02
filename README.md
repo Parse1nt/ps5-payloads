@@ -17,7 +17,7 @@ https://parse1nt.github.io/ps5-payloads/payloads_v2.json
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last updated | Links |
 | --- | --- | --- | --- | --- |
-| **ps5upload** | `v14.0.25` | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser. | `2027-01-01` | [Repository](https://github.com/phantomptr/ps5upload) · [Download](https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf) |
+| **ps5upload** | `v14.0.26` | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser. | `2027-01-01` | [Repository](https://github.com/phantomptr/ps5upload) · [Download](https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/ps5upload-14.0.26.elf) |
 | **ElKerninoStuff** | `v0.2.0` | PS5 14.xx kstuff-ng | `2026-12-31` | [Repository](https://github.com/Fenix46/kstuff-ng-14.xx/) · [Download](https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf) |
 | **elnino-autoloader** | `elnino-v1.0.8` | Offline ElNino WebKit autoloader installer for PS5 14.00-14.42 | `2026-12-31` | [Repository](https://github.com/eymenhuda/elnino-autoloader) · [Download](https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf) |
 | **ps5-fgng** | `v1.0.1` | FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone. | `2026-12-31` | [Repository](https://github.com/Swordpdf/ps5-fgng) · [Download](https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf) |
