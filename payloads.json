@@ -1,5 +1,18 @@
 [
   {
+    "name": "ps5-fgng",
+    "filename": "ps5-fgng_v1.0.2.elf",
+    "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.2/ps5-fg-ng-1.0.2.elf",
+    "source": "https://github.com/Swordpdf/ps5-fgng",
+    "author": "Swordpdf",
+    "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
+    "last_update": "2027-01-02",
+    "version": "v1.0.2",
+    "category": "Utilities & Tools",
+    "checksum": "1fb5ae5dac82777bfd4d4514d216dad17026e6695a8d47f63412e0585f089f84",
+    "icon_key": "e4f6d1d88e181125f908130979fec972473ee322ccff7040ab7d97b5f60acfdd"
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v14.0.26.elf",
     "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/ps5upload-14.0.26.elf",
@@ -23,7 +36,7 @@
     "version": "v0.2.0",
     "category": "System & Jailbreak",
     "checksum": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68",
-    "icon_key": "c24f403fec3e5fd32290610d57163aced5d5b3a73194a3d5896c44497429f317"
+    "icon_key": "fa6b5f05159c6bcc2f6f09655d5871a77758c03d9d42dc29b8f5580e5fd7632a"
   },
   {
     "name": "elnino-autoloader",
@@ -36,20 +49,7 @@
     "version": "elnino-v1.0.8",
     "category": "Loaders",
     "checksum": "040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157",
-    "icon_key": "abd7ea765d33efbabde11c1bd200f21b1f0b654ab7422dbd588a83c00c83856d"
-  },
-  {
-    "name": "ps5-fgng",
-    "filename": "ps5-fgng_v1.0.1.elf",
-    "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
-    "source": "https://github.com/Swordpdf/ps5-fgng",
-    "author": "Swordpdf",
-    "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
-    "last_update": "2026-12-31",
-    "version": "v1.0.1",
-    "category": "Utilities & Tools",
-    "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
-    "icon_key": "e4f6d1d88e181125f908130979fec972473ee322ccff7040ab7d97b5f60acfdd"
+    "icon_key": "f4bcc6861b4da6698fd78cb9a0fe842edc76b7d18b3c1886822faa19ac552738"
   },
   {
     "name": "ps5-web-file-manager",
@@ -62,7 +62,7 @@
     "version": "v1.19",
     "category": "Files & Saves",
     "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
-    "icon_key": "46e33ca099f395a8581b00a6585703bc6ca8d6c01829d949c21b93f37cb39f13"
+    "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
   },
   {
     "name": "Kacpers-ViceTuner",
@@ -101,7 +101,7 @@
     "version": "v0.4.2",
     "category": "Utilities & Tools",
     "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
-    "icon_key": "1d85a3692c60542470fef4e7aab259065c471f213d827a70667c560232208f40"
+    "icon_key": "d391394109ad1e3b998db962db01726fff465e9474fd4aa713d659a1ff0d47c6"
   },
   {
     "name": "ShadowMountPlus-14.23",
@@ -114,7 +114,7 @@
     "version": "1.7beta11-14.23.2",
     "category": "Utilities & Tools",
     "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
-    "icon_key": "5875825019cd6c32a1ec7cf83376d2a70570aa7016dda4d709a205d0209ed75b"
+    "icon_key": "75e20bd7b48e70b6271686c209b186aee7c215a22436cd551c9ac712b1324b96"
   },
   {
     "name": "nanoDNS",
@@ -127,6 +127,6 @@
     "version": "0.4a",
     "category": "Networking & Servers",
     "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
-    "icon_key": "13afef33e0e36e74eef2b0b1a817150159898076e1366c7f5d319ab4d2dd2ead"
+    "icon_key": "e031e25066268cd1f4df8a61ead4aa89fef05831f3a9c9b2b60bcd81b3f03586"
   }
 ]
